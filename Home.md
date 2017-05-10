@@ -7,3 +7,7 @@
 6. Look for inactive players
 7. Estimate the number of players in 3 months
 8. Estimate the number of players ready to drop out
+9. Verify marketing campaign
+10. Look for bots
+12. Top players of the month
+13. What is the best moment to show ads
