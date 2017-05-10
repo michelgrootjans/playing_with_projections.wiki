@@ -10,5 +10,4 @@ player_id: 9864, player_name: 'Mary', games_played: 84
 Bonus for this challenge:
 `active` means: this player ended at least 10 games in the last 7 days, and has played for at least 60 minutes during the same period.
 
-
-[[Next challenge|Look for inactive players]]
+[[Next challenge|Estimate the number of players in 3 months]]

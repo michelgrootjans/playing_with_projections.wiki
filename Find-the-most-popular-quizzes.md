@@ -11,4 +11,4 @@ quiz_id: 4964, times_played: 22, quiz_title: Cities!
 ...
 ```
 
-[[Next challenge|Look for active players]]
+[[Next challenge|Look for inactive players]]
