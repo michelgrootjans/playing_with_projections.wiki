@@ -1,5 +1,5 @@
 # The challenges
-1. Count the number of events
+[1. Count the number of events]
 2. Count the number of registered players
 3. Count the number of players registered per month
 4. Find the most popular quizzes
