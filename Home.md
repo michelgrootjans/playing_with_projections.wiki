@@ -9,10 +9,3 @@ First things first: if you have any questions, complaints, doubts or reservation
 1. [[Look for active players]]
 
 [[Advanced challenges]]
-# The advanced challenges
-1. [[Estimate the number of players in 3 months]]
-1. [[Estimate the number of players ready to drop out]]
-1. [[Verify marketing campaign]]
-1. [[Look for bots]]
-1. [[Top players of the month]]
-1. [[What is the best moment to show ads]]
