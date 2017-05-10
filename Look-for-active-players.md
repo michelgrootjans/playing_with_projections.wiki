@@ -1,5 +1,3 @@
-This one is the first where we'll introduce some logic in the projections. You'll have to take into account what an `active` player means.
-
 `active` means: this player ended at least 10 games in the last 7 days. The expected output looks like this:
 ```
 player_id: 1622, player_name: 'John', games_played: 75
