@@ -1,1 +1,1 @@
-[[Next challenge|Verify marketing campaign]]
+[[Back to advanced challenges|Advanced challenges]]
