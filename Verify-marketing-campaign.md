@@ -1,1 +1,1 @@
-[[Next challenge|Look for bots]]
+[[Back to advanced challenges|Advanced challenges]]
