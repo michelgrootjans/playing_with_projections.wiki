@@ -5,4 +5,7 @@ player_id: 9864, player_name: 'Mary', games_played: 84
 ...
 ```
 
+### A small extra challenge
+
+How did you solve this problem? Did you loop over the events more then once? If you did, also try to solve the problem by only looping over the events one time. If you're up to it, try to do this for the next challenges also.
 [[Next challenge|Look for active players]]
