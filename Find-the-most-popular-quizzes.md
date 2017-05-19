@@ -11,4 +11,8 @@ quiz_id: 4964, times_played: 22, quiz_title: Cities!
 ...
 ```
 
+### A small tip
+
+If you use the data files with the dates like `4_2015_01_2017_01.json` you will find that the titles, answers and names look strange like: `B56FT`. This is only because we want to decrease the file size.
+
 [[Next challenge|Look for inactive players]]
