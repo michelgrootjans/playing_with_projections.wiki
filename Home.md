@@ -3,6 +3,8 @@ After every break there will also be a small round-up for discussions.
 
 # The domain events
 
+A listing of the events can be found [here](https://github.com/michelgrootjans/playing_with_projections/raw/master/event-types.pdf).
+
 ![domain events](https://raw.githubusercontent.com/wiki/michelgrootjans/playing_with_projections/domain_events.jpg)
 
 # The basic challenges
